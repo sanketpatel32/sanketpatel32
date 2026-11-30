@@ -13,6 +13,20 @@ I build reliable backend systems, local-first developer tools, and practical AI 
 
 </div>
 
+## Try my developer tools
+
+### [Blunt Code](https://github.com/sanketpatel32/Blunt-code)
+
+Scan a codebase for quality and security issues in a local Windows app. Start with a folder you already work in and review findings from Ruff, Biome, Semgrep, SonarQube, and other analyzers in one place.
+
+[Get the Windows release](https://github.com/sanketpatel32/Blunt-code/releases/latest) · [Quick start](https://github.com/sanketpatel32/Blunt-code#-quick-start) · [Report an issue](https://github.com/sanketpatel32/Blunt-code/issues/new)
+
+### [mdpeek](https://github.com/sanketpatel32/Mdpeek)
+
+Open a project folder in a local Markdown workspace with an editor, live preview, PDF support, and a built-in terminal.
+
+[Download for Windows, Linux, or macOS](https://github.com/sanketpatel32/Mdpeek/releases/latest) · [Screenshots](https://github.com/sanketpatel32/Mdpeek#screenshots) · [Give feedback](https://github.com/sanketpatel32/Mdpeek/issues/new/choose)
+
 ## About
 
 I'm a software engineer from Jamnagar, India, working on backend and AI systems at **The Algorithm**. I care about software that is fast, private, and easy to run.
@@ -22,12 +36,11 @@ I'm a software engineer from Jamnagar, India, working on backend and AI systems 
 - **AI:** practical LLM workflows, inference, voice agents, and automation
 - **Learning:** system design, distributed systems, and software architecture
 
-## Featured projects
+## More projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Blunt Code**](https://github.com/sanketpatel32/Blunt-code) | Local code-quality and security platform that runs Ruff, Biome, Semgrep, SonarQube, and secret scanning in one private Windows app. No cloud, no account, no telemetry. 30 releases. ([site](https://sanketpatel32.github.io/Blunt-code/)) | Go, React, SQLite |
-| [**mdpeek**](https://github.com/sanketpatel32/Mdpeek) | ~7 MB native Windows workspace for Markdown, PDFs, code, notebooks, and whiteboards, with a built-in terminal and peer-to-peer collaboration. 30 releases. | Tauri 2, Rust, JavaScript |
+| [**GitHub Bot Store**](https://github.com/sanketpatel32/github-bot-store) | Self-hosted GitHub bots for issue triage, pull request reviews, releases, and maintenance ([releases](https://github.com/sanketpatel32/github-bot-store/releases/latest)) | Go |
 | [**System Design Quest**](https://github.com/sanketpatel32/system-design-quest) | Game-style system design practice for SDE interviews, with India-market examples and deterministic grading ([live](https://system-design-quest-phi.vercel.app)) | TypeScript, React, Vite |
 | [**Discord VC Reader**](https://github.com/sanketpatel32/Discord-TTS) | Discord bot that reads voice-channel chat aloud with natural TTS in English, Hindi, and Hinglish, in ~25-45 MB RAM with monthly budget limits ([site](https://sanketpatel32.github.io/Discord-TTS/)) | Rust, OpenAI Realtime, SQLite |
 | [**Salon Booking Platform**](https://github.com/sanketpatel32/fresha-salon-app) | Full-stack salon platform with paid bookings, idempotent payment webhooks, staff scheduling, and email reminders ([demo video](https://youtu.be/590sL3StJRM)) | Node.js, Express, React, PostgreSQL, Cashfree |
