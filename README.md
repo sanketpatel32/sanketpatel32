@@ -6,12 +6,19 @@
 
 I build reliable backend systems, local-first developer tools, and practical AI workflows.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sanketpatel.online-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://sanketpatel.online)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sanketp.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://sanketp.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sanketpatel32-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanketpatel32/)
 [![X](https://img.shields.io/badge/X-@camouflage32p-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/camouflage32p)
 [![GitHub](https://img.shields.io/badge/GitHub-sanketpatel32-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/sanketpatel32)
 
 </div>
+
+## Open source contributions
+
+[![Kestra contributor badge for my first merged pull request](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+
+<a href="https://github.com/sanketpatel32?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="64" alt="GitHub Pull Shark (Silver)" /></a>
+<a href="https://github.com/sanketpatel32?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png" width="64" alt="GitHub Pair Extraordinaire (Silver)" /></a>
 
 ## Try my developer tools
 
