@@ -17,8 +17,18 @@ I build reliable backend systems, local-first developer tools, and practical AI 
 
 [![Kestra contributor badge for my first merged pull request](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
+[![Rust Anything Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/sanketpatel32/badge.svg)](https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141988)
+
+[![Flisk Founding Contributor #28 of 100](https://img.shields.io/static/v1?label=%E2%9A%A1%20FOUNDING%20CONTRIBUTOR&message=%2328%20of%20100%20%E2%80%A2%20%40sanketpatel32&color=06b6d4&labelColor=07080f&style=for-the-badge)](https://badges.flisk.si/sanketpatel32-77952740/)
+[![Flisk Veteran for 30 or more merged PRs](https://img.shields.io/static/v1?label=FLISK%20VETERAN&message=30%2B%20merged%20PRs%20%E2%80%A2%20%40sanketpatel32&color=8b5cf6&labelColor=07080f&style=for-the-badge)](https://badges.flisk.si/sanketpatel32-77952740/)
+[![Flisk White Belt](https://img.shields.io/static/v1?label=FLISK%20WHITE%20BELT&message=8-7%20kyu%20%E2%80%A2%20%40sanketpatel32&color=e5e7eb&labelColor=07080f&style=for-the-badge)](https://badges.flisk.si/sanketpatel32-77952740/)
+[![Flisk Hall of Fame for 30 merged PRs](https://img.shields.io/badge/FLISK%20HALL%20OF%20FAME-%40sanketpatel32%20%E2%80%A2%2030%20merged%20PRs-06b6d4?style=for-the-badge&labelColor=07080f)](https://badges.flisk.si/sanketpatel32-77952740/)
+
+<a href="https://github.com/serverpod/serverpod/discussions/2456#discussioncomment-20158442"><img src="https://serverpod.dev/badges/pr-1.webp" width="64" alt="Serverpod Nebula Novice" title="Serverpod Nebula Novice" /></a>
 <a href="https://github.com/sanketpatel32?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="64" alt="GitHub Pull Shark (Silver)" /></a>
 <a href="https://github.com/sanketpatel32?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png" width="64" alt="GitHub Pair Extraordinaire (Silver)" /></a>
+
+Rust Anything contributor card ([dark](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/sanketpatel32/card-dark.png) · [light](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/sanketpatel32/card-light.png))
 
 ## Try my developer tools
 
