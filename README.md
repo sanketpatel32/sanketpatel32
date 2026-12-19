@@ -43,11 +43,11 @@ Scan a codebase for quality and security issues in a local Windows app. Start wi
 
 [Get the Windows release](https://github.com/sanketpatel32/Blunt-code/releases/latest) · [Quick start](https://github.com/sanketpatel32/Blunt-code#-quick-start) · [Report an issue](https://github.com/sanketpatel32/Blunt-code/issues/new)
 
-### [mdpeek](https://github.com/sanketpatel32/Mdpeek)
+### [MDpeek](https://github.com/sanketpatel32/Mdpeek)
 
 Open a project folder in a local Markdown workspace with an editor, live preview, PDF support, and a built-in terminal.
 
-[Download for Windows, Linux, or macOS](https://github.com/sanketpatel32/Mdpeek/releases/latest) · [Screenshots](https://github.com/sanketpatel32/Mdpeek#screenshots) · [Give feedback](https://github.com/sanketpatel32/Mdpeek/issues/new/choose)
+[Download for Windows, Linux, or Intel Mac](https://github.com/sanketpatel32/Mdpeek/releases/latest) · [Split view screenshot](https://github.com/sanketpatel32/Mdpeek/blob/main/.github/assets/mdpeek-split.png) · [Give feedback](https://github.com/sanketpatel32/Mdpeek/issues/new/choose)
 
 ## About
 
@@ -66,7 +66,7 @@ I'm a software engineer from Jamnagar, India, working on backend and AI systems 
 | [**System Design Quest**](https://github.com/sanketpatel32/system-design-quest) | Game-style system design practice for SDE interviews, with India-market examples and deterministic grading ([live](https://system-design-quest-phi.vercel.app)) | TypeScript, React, Vite |
 | [**Discord VC Reader**](https://github.com/sanketpatel32/Discord-TTS) | Discord bot that reads voice-channel chat aloud with natural TTS in English, Hindi, and Hinglish, in ~25-45 MB RAM with monthly budget limits ([site](https://sanketpatel32.github.io/Discord-TTS/)) | Rust, OpenAI Realtime, SQLite |
 | [**Salon Booking Platform**](https://github.com/sanketpatel32/fresha-salon-app) | Full-stack salon platform with paid bookings, idempotent payment webhooks, staff scheduling, and email reminders ([demo video](https://youtu.be/590sL3StJRM)) | Node.js, Express, React, PostgreSQL, Cashfree |
-| [**Code Archaeology**](https://github.com/sanketpatel32/code-archaeology-backend) | Git-history analytics that finds hotspots, ownership, and complexity risks in any repository ([live](https://code-archaeology-frontend.vercel.app)) | Bun, Fastify, PostgreSQL, Redis, Next.js |
+| [**Code Archaeology**](https://code-archaeology-frontend.vercel.app) | Git-history analytics that finds hotspots, ownership, and complexity risks in any repository | Bun, Fastify, PostgreSQL, Redis, Next.js |
 
 ## Toolbox
 
